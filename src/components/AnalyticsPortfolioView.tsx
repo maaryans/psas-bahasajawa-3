@@ -470,10 +470,10 @@ export const AnalyticsPortfolioView: React.FC<AnalyticsPortfolioViewProps> = ({
                 Aplikasi ini dirancang 100% statis (React + TypeScript + Vite + Tailwind CSS) tanpa server, tanpa database eksternal, dan tanpa API key berbayar. Semua progres, karya, refleksi, dan papan peringkat tersimpan lokal di <code className="font-mono">localStorage</code> browser perangkat murid.
               </p>
               <div className="p-3 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 font-mono text-[11px] space-y-1 text-slate-800 dark:text-slate-200">
-                <p>1. npm install</p>
-                <p>2. npm run dev (menjalankan pratinjau lokal di port 3000)</p>
-                <p>3. npm run build (menghasilkan folder statis dist/)</p>
-                <p>4. Publikasi GitHub Pages: atur base: './' di vite.config.ts lalu unggah isi dist/ ke branch gh-pages.</p>
+                <p>1. Workflow GitHub Actions sudah tersedia di .github/workflows/deploy.yml</p>
+                <p>2. vite.config.ts sudah memakai base: './' agar aset aman di subpath GitHub Pages</p>
+                <p>3. Push semua perubahan (termasuk folder .github/) ke branch main atau master</p>
+                <p>4. Buka tab Actions di GitHub — workflow akan otomatis build & deploy ke Pages</p>
               </div>
               <p className="text-amber-700 dark:text-amber-300">
                 Catatan batasan: Karena berjalan lokal tanpa backend, papan peringkat (leaderboard) dan portofolio tidak tersinkronisasi antarperangkat murid yang berbeda.
